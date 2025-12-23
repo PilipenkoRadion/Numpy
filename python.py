@@ -1,5 +1,5 @@
 # # from flask import request, jsonify
-# import numpy as np
+import numpy as np
 
 
 # # sleep = np.array([7.5, 5.0, 8.0, 6.0, 7.0])
@@ -70,8 +70,6 @@
 # print(list_int.shape)
 
 
-
-
 # # name2_2= np.array([1, 2, 3, 4, 5,6])
 # name = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9])
 # name1 = name.reshape(1,1,1,9)
@@ -87,9 +85,57 @@
 # print(list_array * 1000)
 
 
+# x = [1, 2, 3]
+# y = x
+# y.append(4)
+# print(x)
 
 
+# arr4 = np.arange(0,20,1.5)
+# arr4
 
+
+# Создание массивов разными способами
+# print(np.array([1,2,3,4,5]))
+# print(np.arange(5))
+# print(np.arange(1,10,2))
+# print(np.linspace(0,10,5))
+# print(np.zeros(4))
+# print(np.ones(4))
+# print(np.full(5,9))
+
+
+# Работа с формой массива
+arr = np.arange(12)
+# print(arr.reshape(3, 4))
+# print(arr.reshape(2,2,3))
+print(arr.ndim)
+print(arr.shape)
+# print(arr)
+
+
+# Индексация и срезы
+# arr = np.array([10, 20, 30, 40, 50])
+
+# print(arr[0])
+# print(arr[-1])
+# print(arr[1:4])
+# print(arr[arr > 25])
+
+
+# # Для матриц
+# matrix = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+
+# # print(matrix[0, 1])  # элемент
+# # print(matrix[:, 1])  # столбец
+# print(matrix[1, :])  # строка
+matrix = np.array([[10, 20, 30], [40, 50, 60], [70, 80, 90]])
+# print(matrix[2, 1])
+# # print(matrix[:,0])
+# print(matrix[0:2, 1:])
+# print(matrix[matrix > 50])
+# print(matrix[1])
+print(matrix[::-1])
 
 
 
